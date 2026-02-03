@@ -1,0 +1,9 @@
+node_modules
+.git
+.manus-logs
+screenshots
+preview-notes.txt
+image-urls.txt
+ideas.md
+*.log
+.DS_Store
